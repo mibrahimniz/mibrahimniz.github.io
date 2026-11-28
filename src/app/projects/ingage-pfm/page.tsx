@@ -4,7 +4,7 @@ import { projects } from "@/lib/projects";
 const project = projects.find((project) => project.slug === "ingage-pfm");
 
 export const metadata = {
-  title: "Ingage PFM | Muhammad Ibrahim Nizamani",
+  title: "Ingage PFM",
   description: "Ingage PFM personal finance and distributed banking platform.",
 };
 

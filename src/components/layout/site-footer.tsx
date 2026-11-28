@@ -1,95 +1,63 @@
-import { FaLinkedinIn } from "react-icons/fa";
-import { FiFileText } from "react-icons/fi";
-import { SiGithub, SiUpwork } from "react-icons/si";
+import { FaGithub, FaLinkedinIn } from "react-icons/fa";
+import { SiUpwork } from "react-icons/si";
 import { siteConfig } from "@/lib/site";
 
 export function SiteFooter() {
+  const socialLinks = [
+    {
+      label: "GitHub",
+      href: siteConfig.links.github,
+      network: "github",
+      icon: <FaGithub aria-hidden="true" className="h-4 w-4" />,
+    },
+    {
+      label: "LinkedIn",
+      href: siteConfig.links.linkedin,
+      network: "linkedin",
+      icon: <FaLinkedinIn aria-hidden="true" className="h-4 w-4" />,
+    },
+    ...(siteConfig.links.upwork
+      ? [
+          {
+            label: "Upwork",
+            href: siteConfig.links.upwork,
+            network: "upwork",
+            icon: <SiUpwork aria-hidden="true" className="h-4 w-4" />,
+          },
+        ]
+      : []),
+  ];
+
   return (
     <footer className="border-t border-(--border)">
-      <div className="shell flex flex-col gap-5 py-7 sm:flex-row sm:items-center sm:justify-between">
-        <p className="text-sm text-(--muted-foreground)">
-          © {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
+      <div className="shell flex flex-col gap-4 py-5 sm:flex-row sm:items-center sm:justify-between">
+        <p className="text-xs text-(--muted-foreground)">
+          © {new Date().getFullYear()} {siteConfig.name}
         </p>
-
         <nav aria-label="Professional links">
-          <ul className="flex flex-wrap items-center gap-5">
-            <li>
-              <a
-                href={siteConfig.links.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub"
-                className="group relative inline-flex items-center gap-2 text-sm font-medium text-(--muted-foreground) transition-all duration-300 hover:-translate-y-0.5 hover:text-(--foreground) focus-visible:ring-2 focus-visible:ring-(--foreground) focus-visible:outline-none"
-              >
-                <SiGithub
-                  className="h-4 w-4 transition-transform duration-300 group-hover:scale-110"
-                  aria-hidden="true"
-                />
-
-                <span className="relative">
-                  GitHub
-                  <span className="absolute -bottom-1 left-0 h-px w-0 bg-current transition-all duration-300 group-hover:w-full" />
-                </span>
-              </a>
-            </li>
-
-            <li>
-              <a
-                href={siteConfig.links.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-                className="group relative inline-flex items-center gap-2 text-sm font-medium text-(--muted-foreground) transition-all duration-300 hover:-translate-y-0.5 hover:text-[#0A66C2] focus-visible:ring-2 focus-visible:ring-[#0A66C2] focus-visible:outline-none"
-              >
-                <FaLinkedinIn
-                  className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:scale-110"
-                  aria-hidden="true"
-                />
-
-                <span className="relative">
-                  LinkedIn
-                  <span className="absolute -bottom-1 left-0 h-px w-0 bg-current transition-all duration-300 group-hover:w-full" />
-                </span>
-              </a>
-            </li>
-
-            <li>
-              <a
-                href={siteConfig.links.upwork}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Upwork"
-                className="group relative inline-flex items-center gap-2 text-sm font-medium text-(--muted-foreground) transition-all duration-300 hover:-translate-y-0.5 hover:text-[#14A800] focus-visible:ring-2 focus-visible:ring-[#14A800] focus-visible:outline-none"
-              >
-                <SiUpwork
-                  className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:scale-110"
-                  aria-hidden="true"
-                />
-
-                <span className="relative">
-                  Upwork
-                  <span className="absolute -bottom-1 left-0 h-px w-0 bg-current transition-all duration-300 group-hover:w-full" />
-                </span>
-              </a>
-            </li>
-
+          <ul className="flex flex-wrap gap-x-5 gap-y-2">
+            {socialLinks.map((link) => (
+              <li key={link.label}>
+                <a
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-social={link.network}
+                  className="social-link min-h-9 text-xs font-medium"
+                >
+                  {link.icon}
+                  {link.label}
+                </a>
+              </li>
+            ))}
             <li>
               <a
                 href={siteConfig.links.resume}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Resume"
-                className="group relative inline-flex items-center gap-2 text-sm font-medium text-(--muted-foreground) transition-all duration-300 hover:-translate-y-0.5 hover:text-(--foreground) focus-visible:ring-2 focus-visible:ring-(--foreground) focus-visible:outline-none"
+                  className="inline-flex min-h-9 items-center text-xs font-medium text-(--muted-foreground) hover:text-(--accent)"
               >
-                <FiFileText
-                  className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:scale-110"
-                  aria-hidden="true"
-                />
-
-                <span className="relative">
-                  Resume
-                  <span className="absolute -bottom-1 left-0 h-px w-0 bg-current transition-all duration-300 group-hover:w-full" />
-                </span>
+                Resume
               </a>
             </li>
           </ul>

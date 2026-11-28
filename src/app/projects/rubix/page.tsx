@@ -4,7 +4,7 @@ import { projects } from "@/lib/projects";
 const project = projects.find((project) => project.slug === "rubix");
 
 export const metadata = {
-  title: "Rubix | Muhammad Ibrahim Nizamani",
+  title: "Rubix",
   description: "Rubix enterprise digital banking platform and backend services.",
 };
 

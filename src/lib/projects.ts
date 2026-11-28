@@ -4,10 +4,8 @@ export type Project = {
   category: string;
   period: string;
   description: string;
-  overview: string;
   role: string;
   contributions: readonly string[];
-  technicalHighlights: readonly string[];
   technologies: readonly string[];
 };
 
@@ -19,42 +17,24 @@ export const projects = [
     period: "September 2025 – Present",
 
     description:
-      "Enterprise data catalog, governance, lineage, and collaboration platform for discovering and managing organizational data assets.",
+      "Enterprise data governance platform for cataloging organizational assets and collaborating around them.",
 
-    overview:
-      "BayanatiHub is a centralized enterprise data governance platform designed to support metadata management, data discovery, lineage visualization, governance workflows, collaboration, and enterprise data operations.",
-
-    role: "Senior Full Stack Engineer responsible for designing and shipping frontend and backend capabilities across governance, metadata, collaboration, integrations, and platform workflows.",
+    role: "Senior Full Stack Engineer working across frontend and backend platform capabilities.",
 
     contributions: [
-      "Designed and shipped enterprise governance and metadata-management capabilities for centralized data operations.",
-      "Built lineage visualization experiences for improving visibility into relationships between organizational data assets.",
-      "Developed scalable APIs and enterprise integrations for Power BI, Qlik Sense, metadata connectors, and pipeline systems.",
-      "Implemented Active Directory and ADFS authentication workflows for enterprise environments.",
-      "Delivered collaboration capabilities including Teams, Planner & Tasks, shared workspaces, comments, chat, and project collaboration workflows.",
-      "Contributed to AI-assisted metadata experiences including AI-generated descriptions and profiling workflows.",
-      "Worked across frontend and backend systems to deliver modular platform capabilities as the product evolved.",
-    ],
-
-    technicalHighlights: [
-      "React-based frontend with Redux Toolkit and RTK Query for application state and API interaction.",
-      "React Flow used for lineage visualization and graph-oriented data relationships.",
-      "Socket.IO used for real-time collaboration and communication capabilities.",
-      "Node.js and Express.js used for backend APIs and application services.",
-      "Sequelize and MSSQL Server used for data persistence and backend data access.",
-      "Enterprise integrations connected the platform with external analytics, metadata, identity, and pipeline systems.",
+      "Built metadata management and lineage visualization features for discovering organizational data assets.",
+      "Developed integrations for Power BI, Qlik Sense, metadata connectors, and data pipelines.",
+      "Implemented Active Directory and ADFS authentication, plus collaboration workflows for Teams, Planner, and shared workspaces.",
+      "Contributed to AI-assisted metadata descriptions and profiling workflows.",
     ],
 
     technologies: [
       "React",
       "Redux Toolkit",
-      "RTK Query",
-      "Tailwind CSS",
       "React Flow",
       "Socket.IO",
       "Node.js",
       "Express.js",
-      "Sequelize",
       "MSSQL Server",
     ],
   },
@@ -66,30 +46,15 @@ export const projects = [
     period: "July 2023 – March 2025",
 
     description:
-      "Personal finance platform supporting transaction insights, budgeting, savings, notifications, and intelligent financial workflows in enterprise banking environments.",
+      "Personal finance platform that helps banking customers understand spending and manage financial goals.",
 
-    overview:
-      "Ingage PFM is a personal finance management platform used in enterprise banking environments to provide customers with financial insights and tools around transactions, budgeting, savings, notifications, and other financial workflows.",
-
-    role: "Software Engineer focused heavily on backend systems, distributed processing, financial workflows, integrations, and production banking services.",
+    role: "Software Engineer focused on backend services, financial workflows, and integrations.",
 
     contributions: [
-      "Designed and shipped distributed backend modules powering transaction insights, budgeting systems, notifications, savings goals, and financial workflows.",
-      "Worked across scalable microservices architectures involving service components, background processors, and message adapters.",
-      "Built production-grade APIs and backend workflows supporting customer-facing financial products.",
-      "Worked on open-banking integrations supporting financial data and banking workflows.",
-      "Implemented RabbitMQ-based distributed messaging for asynchronous processing and service communication.",
-      "Worked with Kubernetes-powered containerized deployments for production banking services.",
-      "Collaborated with cross-functional engineering teams to deliver production-ready backend enhancements within agile release cycles.",
-    ],
-
-    technicalHighlights: [
-      "Node.js and Express.js used for production backend services and APIs.",
-      "TypeScript and Python used across backend modules and supporting services.",
-      "RabbitMQ provided distributed messaging and asynchronous processing capabilities.",
-      "Kubernetes and Docker supported containerized production deployments.",
-      "MSSQL Server and ODBC supported data access and financial application workflows.",
-      "REST APIs supported communication between services and customer-facing financial modules.",
+      "Built backend modules for transaction insights, budgeting, savings goals, notifications, and financial workflows.",
+      "Implemented RabbitMQ messaging for asynchronous processing across distributed services.",
+      "Developed APIs and open-banking integrations for customer-facing financial products.",
+      "Supported containerized production deployments using Docker and Kubernetes.",
     ],
 
     technologies: [
@@ -100,8 +65,6 @@ export const projects = [
       "RabbitMQ",
       "Kubernetes",
       "MSSQL Server",
-      "ODBC",
-      "REST APIs",
       "Docker",
     ],
   },
@@ -113,41 +76,23 @@ export const projects = [
     period: "February 2022 – June 2023",
 
     description:
-      "Enterprise digital banking platform supporting retail and corporate banking operations through interconnected financial services and workflows.",
+      "Digital banking platform for retail and corporate banking operations.",
 
-    overview:
-      "Rubix is an enterprise digital banking platform supporting retail and corporate banking operations through interconnected services covering accounts, payroll, transfers, standing orders, beneficiaries, and back-office workflows.",
-
-    role: "Software Engineer focused on backend services, banking workflows, APIs, microservices, and distributed financial systems.",
+    role: "Software Engineer focused on backend services and digital banking workflows.",
 
     contributions: [
-      "Designed and shipped backend services supporting enterprise digital banking workflows.",
-      "Built APIs and modules for account management, payroll systems, transfer services, standing orders, and beneficiary management.",
-      "Worked on back-office workflows supporting day-to-day banking operations.",
-      "Worked across dozens of interconnected microservices and service-oriented backend systems.",
-      "Supported production transaction-processing workflows across distributed financial services.",
-      "Improved backend maintainability and scalability through modular architectures and reusable service patterns.",
-      "Used Redis caching and GraphQL APIs to improve backend service capabilities.",
-    ],
-
-    technicalHighlights: [
-      "Node.js and NestJS used for backend services and modular application architecture.",
-      "TypeScript used for strongly typed backend development.",
-      "Microservices and SOA patterns supported interconnected banking services.",
-      "GraphQL APIs supported communication between application components.",
-      "Redis provided caching capabilities within backend workflows.",
-      "Knex and MSSQL Server supported database access and persistence.",
+      "Built APIs for accounts, payroll, transfers, standing orders, beneficiaries, and back-office workflows.",
+      "Worked across dozens of interconnected microservices supporting banking operations.",
+      "Used Redis caching and GraphQL APIs across backend services.",
     ],
 
     technologies: [
       "Node.js",
       "NestJS",
       "TypeScript",
-      "SOA",
       "Microservices",
       "GraphQL",
       "Redis",
-      "Knex",
       "MSSQL Server",
     ],
   },

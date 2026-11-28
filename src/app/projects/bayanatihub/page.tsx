@@ -4,7 +4,7 @@ import { projects } from "@/lib/projects";
 const project = projects.find((project) => project.slug === "bayanatihub");
 
 export const metadata = {
-  title: "BayanatiHub | Muhammad Ibrahim Nizamani",
+  title: "BayanatiHub",
   description:
     "BayanatiHub enterprise data governance, metadata, lineage, and collaboration platform.",
 };

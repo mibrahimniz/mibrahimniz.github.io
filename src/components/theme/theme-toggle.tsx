@@ -85,10 +85,10 @@ export function ThemeToggle() {
         applyTheme(updatedTheme);
         emitChange();
       }}
-      className="group inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-md border border-(--border) bg-(--surface) text-(--muted-foreground) transition-all duration-200 hover:-translate-y-0.5 hover:border-(--accent)/50 hover:bg-(--accent)/10 hover:text-(--accent) focus-visible:ring-2 focus-visible:ring-(--accent) focus-visible:ring-offset-2 focus-visible:outline-none"
+      className="group inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-md border border-(--border) bg-(--surface) text-(--muted-foreground) hover:border-(--border-strong) hover:text-(--accent)"
     >
       {isDark ? (
-        <HiSun className="h-5 w-5" />
+        <HiSun aria-hidden="true" className="h-5 w-5" />
       ) : (
         <HiMoon
           aria-hidden="true"

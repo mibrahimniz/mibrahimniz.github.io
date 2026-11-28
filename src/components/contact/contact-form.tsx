@@ -63,15 +63,15 @@ export function ContactForm() {
 
         void handleSubmit(formData);
       }}
-      className="space-y-6"
+      className="space-y-5"
     >
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <label
             htmlFor="name"
-            className="mb-2 block font-mono text-sm font-bold tracking-[0.14em] text-(--foreground) uppercase"
+            className="mb-1.5 block text-sm font-medium text-(--foreground)"
           >
-            Your Name <span className="text-(--accent)">*</span>
+            Name <span className="text-(--accent)">*</span>
           </label>
 
           <input
@@ -80,17 +80,17 @@ export function ContactForm() {
             type="text"
             required
             autoComplete="name"
-            placeholder="John Doe"
-            className="h-14 w-full rounded-xl border border-(--border) bg-(--background) px-4 text-sm text-(--foreground) transition-all outline-none placeholder:text-(--muted-foreground) focus:border-(--accent)/60 focus:ring-2 focus:ring-(--accent)/10"
+            placeholder="Your name"
+            className="h-12 w-full rounded-lg border border-(--border) bg-(--surface-soft) px-3.5 text-sm text-(--foreground) outline-none placeholder:text-(--muted-foreground) focus:border-(--accent) focus:ring-2 focus:ring-(--accent)/15"
           />
         </div>
 
         <div>
           <label
             htmlFor="email"
-            className="mb-2 block font-mono text-sm font-bold tracking-[0.14em] text-(--foreground) uppercase"
+            className="mb-1.5 block text-sm font-medium text-(--foreground)"
           >
-            Your Email <span className="text-(--accent)">*</span>
+            Email <span className="text-(--accent)">*</span>
           </label>
 
           <input
@@ -99,85 +99,27 @@ export function ContactForm() {
             type="email"
             required
             autoComplete="email"
-            placeholder="john@example.com"
-            className="h-14 w-full rounded-xl border border-(--border) bg-(--background) px-4 text-sm text-(--foreground) transition-all outline-none placeholder:text-(--muted-foreground) focus:border-(--accent)/60 focus:ring-2 focus:ring-(--accent)/10"
+            placeholder="you@example.com"
+            className="h-12 w-full rounded-lg border border-(--border) bg-(--surface-soft) px-3.5 text-sm text-(--foreground) outline-none placeholder:text-(--muted-foreground) focus:border-(--accent) focus:ring-2 focus:ring-(--accent)/15"
           />
-        </div>
-      </div>
-
-      <div className="grid gap-5 sm:grid-cols-2">
-        <div>
-          <label
-            htmlFor="subject"
-            className="mb-2 block font-mono text-sm font-bold tracking-[0.14em] text-(--foreground) uppercase"
-          >
-            Subject <span className="text-(--accent)">*</span>
-          </label>
-
-          <input
-            id="subject"
-            name="subject"
-            type="text"
-            required
-            placeholder="Project Inquiry / Job Opportunity"
-            className="h-14 w-full rounded-xl border border-(--border) bg-(--background) px-4 text-sm text-(--foreground) transition-all outline-none placeholder:text-(--muted-foreground) focus:border-(--accent)/60 focus:ring-2 focus:ring-(--accent)/10"
-          />
-        </div>
-
-        <div>
-          <label
-            htmlFor="engagement"
-            className="mb-2 block font-mono text-sm font-bold tracking-[0.14em] text-(--foreground) uppercase"
-          >
-            Engagement Type
-          </label>
-
-          <div className="relative">
-            <select
-              id="engagement"
-              name="engagement"
-              defaultValue=""
-              className="h-14 w-full appearance-none rounded-xl border border-(--border) bg-(--background) px-4 pr-12 text-sm text-(--foreground) outline-none focus:border-(--accent)/60 focus:ring-0"
-            >
-              <option value="" disabled>
-                Select an option
-              </option>
-              <option value="Full-time opportunity">Full-time opportunity</option>
-              <option value="Contract / freelance">Contract / freelance</option>
-              <option value="Software project">Software project</option>
-              <option value="Technical consultation">Technical consultation</option>
-              <option value="Other">Other</option>
-            </select>
-
-            <svg
-              aria-hidden="true"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              className="pointer-events-none absolute top-1/2 right-4 h-5 w-5 -translate-y-1/2 text-(--muted-foreground)"
-            >
-              <path strokeLinecap="round" strokeLinejoin="round" d="m6 9 6 6 6-6" />
-            </svg>
-          </div>
         </div>
       </div>
 
       <div>
         <label
           htmlFor="message"
-          className="mb-2 block font-mono text-sm font-bold tracking-[0.14em] text-(--foreground) uppercase"
+          className="mb-1.5 block text-sm font-medium text-(--foreground)"
         >
-          Project Details & Requirements <span className="text-(--accent)">*</span>
+          Message <span className="text-(--accent)">*</span>
         </label>
 
         <textarea
           id="message"
           name="message"
           required
-          rows={6}
-          placeholder="Tell me about your project, technical requirements, goals, or opportunity..."
-          className="min-h-40 w-full resize-y rounded-xl border border-(--border) bg-(--background) px-4 py-4 text-sm leading-6 text-(--foreground) transition-all outline-none placeholder:text-(--muted-foreground) focus:border-(--accent)/60 focus:ring-2 focus:ring-(--accent)/10"
+          rows={5}
+          placeholder="What would you like to discuss?"
+          className="min-h-32 w-full resize-y rounded-lg border border-(--border) bg-(--surface-soft) px-3.5 py-3 text-sm leading-6 text-(--foreground) outline-none placeholder:text-(--muted-foreground) focus:border-(--accent) focus:ring-2 focus:ring-(--accent)/15"
         />
       </div>
 
@@ -233,7 +175,7 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="group flex h-14 w-full items-center justify-center gap-3 rounded-xl bg-linear-to-r from-(--accent) to-(--accent-secondary) px-6 text-sm font-semibold text-white shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
+        className="group button-primary h-12 w-full disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
       >
         {isSubmitting ? (
           <>
